@@ -2,22 +2,44 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Premier Site</title>
-
+    <title>Église La Joie de l'Éternel</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <h1>Bienvenue sur mon premier site Web</h1>
+<!-- HEADER -->
+<header>
+    <img src="images/logo.png" class="logo">
 
-    <p>Site créé avec VS Code et GitHub.</p>
+    <h1>Église La Joie de l'Éternel</h1>
+    <p>Bienvenue dans la présence de Dieu</p>
+</header>
 
-    <button onclick="bonjour()">
-        Cliquez ici
-    </button>
+<!-- MENU -->
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="about.html">À propos</a>
+    <a href="contact.html">Contact</a>
+</nav>
 
-    <script src="js/script.js"></script>
+<!-- SECTION IMAGE -->
+<section>
+    <img src="images/eglise.jpg" class="banner">
+</section>
+
+<!-- SECTION VIDEO -->
+<section>
+    <h2>Dernier culte</h2>
+
+    <video controls width="600">
+        <source src="videos/culte.mp4" type="video/mp4">
+    </video>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Église La Joie de l'Éternel - Tous droits réservés</p>
+</footer>
 
 </body>
 </html>
